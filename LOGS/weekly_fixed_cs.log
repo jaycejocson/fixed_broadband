@@ -1,0 +1,503 @@
+2025-08-01 09:21:44,183 - INFO - Connected (version 2.0, client OpenSSH_for_Windows_7.7)
+2025-08-01 09:21:44,382 - INFO - Authentication (publickey) successful!
+2025-08-01 09:21:44,382 - INFO - Connection successfully established.
+2025-08-01 09:21:45,432 - INFO - [chan 0] Opened sftp connection (server version 3)
+2025-08-01 09:21:45,440 - INFO - Changed to remote directory: /G:/Shared drives/NAI_DATA_STORE/data/raw/ookla_fixed_network_performance
+2025-08-01 09:21:48,275 - INFO - File FixedNetworkPerformance_2025-07-21.parquet downloaded to /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly/FixedNetworkPerformance_2025-07-21.parquet.
+2025-08-01 09:21:53,588 - INFO - File FixedNetworkPerformance_2025-07-22.parquet downloaded to /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly/FixedNetworkPerformance_2025-07-22.parquet.
+2025-08-01 09:21:53,770 - INFO - File FixedNetworkPerformance_2025-07-23.parquet downloaded to /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly/FixedNetworkPerformance_2025-07-23.parquet.
+2025-08-01 09:21:53,791 - INFO - File FixedNetworkPerformance_2025-07-24.parquet downloaded to /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly/FixedNetworkPerformance_2025-07-24.parquet.
+2025-08-01 09:21:53,809 - INFO - File FixedNetworkPerformance_2025-07-25.parquet downloaded to /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly/FixedNetworkPerformance_2025-07-25.parquet.
+2025-08-01 09:21:53,827 - INFO - File FixedNetworkPerformance_2025-07-26.parquet downloaded to /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly/FixedNetworkPerformance_2025-07-26.parquet.
+2025-08-01 09:21:53,846 - INFO - File FixedNetworkPerformance_2025-07-27.parquet downloaded to /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly/FixedNetworkPerformance_2025-07-27.parquet.
+2025-08-01 09:21:53,847 - INFO - Total files downloaded: 7
+2025-08-01 09:21:53,847 - INFO - [chan 0] sftp session closed.
+2025-08-01 09:22:40,562 - INFO - Connected (version 2.0, client OpenSSH_for_Windows_7.7)
+2025-08-01 09:22:42,039 - INFO - Authentication (publickey) successful!
+2025-08-01 09:22:42,039 - INFO - Connection successfully established.
+2025-08-01 09:22:43,581 - INFO - [chan 0] Opened sftp connection (server version 3)
+2025-08-01 09:22:43,588 - INFO - Changed to remote directory: /G:/Shared drives/NAI_DATA_STORE/data/raw/ookla_fixed_network_performance
+2025-08-01 09:22:48,050 - INFO - File FixedNetworkPerformance_2025-07-21.parquet downloaded to /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly/FixedNetworkPerformance_2025-07-21.parquet.
+2025-08-01 09:22:52,662 - INFO - File FixedNetworkPerformance_2025-07-22.parquet downloaded to /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly/FixedNetworkPerformance_2025-07-22.parquet.
+2025-08-01 09:22:52,681 - INFO - File FixedNetworkPerformance_2025-07-23.parquet downloaded to /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly/FixedNetworkPerformance_2025-07-23.parquet.
+2025-08-01 09:22:52,700 - INFO - File FixedNetworkPerformance_2025-07-24.parquet downloaded to /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly/FixedNetworkPerformance_2025-07-24.parquet.
+2025-08-01 09:22:52,719 - INFO - File FixedNetworkPerformance_2025-07-25.parquet downloaded to /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly/FixedNetworkPerformance_2025-07-25.parquet.
+2025-08-01 09:22:52,736 - INFO - File FixedNetworkPerformance_2025-07-26.parquet downloaded to /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly/FixedNetworkPerformance_2025-07-26.parquet.
+2025-08-01 09:22:52,753 - INFO - File FixedNetworkPerformance_2025-07-27.parquet downloaded to /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly/FixedNetworkPerformance_2025-07-27.parquet.
+2025-08-01 09:22:52,753 - INFO - Total files downloaded: 7
+2025-08-01 09:22:52,753 - INFO - [chan 0] sftp session closed.
+2025-08-01 09:25:47,979 - INFO - Connected (version 2.0, client OpenSSH_for_Windows_7.7)
+2025-08-01 09:25:48,189 - INFO - Authentication (publickey) successful!
+2025-08-01 09:25:48,189 - INFO - ✅ SFTP connection established.
+2025-08-01 09:25:49,212 - INFO - [chan 0] Opened sftp connection (server version 3)
+2025-08-01 09:25:49,219 - INFO - Changed to remote OOKLA dir: /G:/Shared drives/NAI_DATA_STORE/data/raw/ookla_fixed_network_performance
+2025-08-01 09:25:52,010 - INFO - Downloaded: FixedNetworkPerformance_2025-07-21.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 09:25:53,976 - INFO - Downloaded: FixedNetworkPerformance_2025-07-22.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 09:25:53,992 - INFO - Downloaded: FixedNetworkPerformance_2025-07-23.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 09:25:54,008 - INFO - Downloaded: FixedNetworkPerformance_2025-07-24.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 09:25:54,023 - INFO - Downloaded: FixedNetworkPerformance_2025-07-25.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 09:25:54,037 - INFO - Downloaded: FixedNetworkPerformance_2025-07-26.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 09:25:54,051 - INFO - Downloaded: FixedNetworkPerformance_2025-07-27.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 09:25:54,052 - INFO - Total OOKLA files downloaded: 7
+2025-08-01 09:25:54,715 - INFO - Changed to remote input dir: /G:/Shared drives/NAI DES OKR/OKR2 Ookla Consistency Score (All Fixed)/INPUT/
+2025-08-01 09:26:00,034 - INFO - Downloaded: NTG_DATABASE_COMMON_FIELD.xlsx -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 09:27:57,364 - INFO - Downloaded: GPON_MAPS.csv -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 09:27:57,371 - INFO - Changed to remote shapefile dir: /G:/Shared drives/NAI DES OKR/OKR2 Ookla Consistency Score (All Fixed)/INPUT/PH_BRGY_SHAPEFILE/
+2025-08-01 09:27:59,730 - INFO - Downloaded: Philippine Barangay Map 2019 V3_region.dbf -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 09:27:59,764 - INFO - Downloaded: Philippine Barangay Map 2019 V3_region.prj -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 09:28:11,701 - INFO - Downloaded: Philippine Barangay Map 2019 V3_region.shp -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 09:28:11,764 - INFO - Downloaded: Philippine Barangay Map 2019 V3_region.shx -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 09:28:11,764 - INFO - ✅ All downloads finished into: /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 09:28:11,764 - INFO - [chan 0] sftp session closed.
+2025-08-01 09:28:59,715 - INFO - Connected (version 2.0, client OpenSSH_for_Windows_7.7)
+2025-08-01 09:28:59,933 - INFO - Authentication (publickey) successful!
+2025-08-01 09:28:59,934 - INFO - ✅ SFTP connection established.
+2025-08-01 09:29:01,080 - INFO - [chan 0] Opened sftp connection (server version 3)
+2025-08-01 09:29:01,087 - INFO - Changed to remote shapefile dir: /G:/Shared drives/NAI DES OKR/OKR2 Ookla Consistency Score (All Fixed)/INPUT/PH_BRGY_SHAPEFILE/
+2025-08-01 09:29:02,780 - INFO - Downloaded: Philippine Barangay Map 2019 V3_region.dbf -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly/shp
+2025-08-01 09:29:02,800 - INFO - Downloaded: Philippine Barangay Map 2019 V3_region.prj -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly/shp
+2025-08-01 09:29:13,971 - INFO - Downloaded: Philippine Barangay Map 2019 V3_region.shp -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly/shp
+2025-08-01 09:29:14,016 - INFO - Downloaded: Philippine Barangay Map 2019 V3_region.shx -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly/shp
+2025-08-01 09:29:14,016 - INFO - ✅ All downloads finished into: /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 09:29:14,016 - INFO - [chan 0] sftp session closed.
+2025-08-01 10:03:06,795 - INFO - Reading Shapefile...
+2025-08-01 10:03:39,434 - INFO - None
+2025-08-01 10:03:39,434 - INFO - Reading Barangay Town Tagging...
+2025-08-01 10:03:45,773 - INFO - Barangay Tagging shape: (42046, 6)
+2025-08-01 10:03:45,773 - INFO - Reading NAP Maps CSV...
+2025-08-01 10:05:15,957 - INFO - NAP Maps shape: (233651, 5)
+2025-08-01 10:06:40,622 - INFO - Reading Shapefile...
+2025-08-01 10:07:13,071 - INFO - None
+2025-08-01 10:07:13,071 - INFO - Reading Barangay Town Tagging...
+2025-08-01 10:07:19,529 - INFO - Barangay Tagging shape: (42046, 6)
+2025-08-01 10:07:19,530 - INFO - Reading NAP Maps CSV...
+2025-08-01 10:08:46,406 - INFO - NAP Maps shape: (233651, 5)
+2025-08-01 10:08:46,406 - INFO - Output directory verified/created: /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly
+2025-08-01 10:08:46,407 - INFO - Files to process: 7
+2025-08-01 10:08:46,407 - INFO - ['FixedNetworkPerformance_2025-07-21.parquet', 'FixedNetworkPerformance_2025-07-22.parquet', 'FixedNetworkPerformance_2025-07-23.parquet', 'FixedNetworkPerformance_2025-07-24.parquet', 'FixedNetworkPerformance_2025-07-25.parquet', 'FixedNetworkPerformance_2025-07-26.parquet', 'FixedNetworkPerformance_2025-07-27.parquet']
+2025-08-01 10:08:46,407 - INFO - Loading FixedNetworkPerformance_2025-07-21.parquet
+2025-08-01 10:08:50,669 - INFO - Converted FixedNetworkPerformance_2025-07-21.parquet to GeoDataFrame
+2025-08-01 10:10:24,139 - INFO - Spatial joins done for FixedNetworkPerformance_2025-07-21.parquet
+2025-08-01 10:10:36,840 - INFO - FixedNetworkPerformance_2025-07-21.parquet appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_weekly_cs_wk30.csv
+2025-08-01 10:10:36,841 - INFO - Loading FixedNetworkPerformance_2025-07-22.parquet
+2025-08-01 10:10:40,258 - INFO - Converted FixedNetworkPerformance_2025-07-22.parquet to GeoDataFrame
+2025-08-01 10:12:02,846 - INFO - Spatial joins done for FixedNetworkPerformance_2025-07-22.parquet
+2025-08-01 10:12:14,492 - INFO - FixedNetworkPerformance_2025-07-22.parquet appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_weekly_cs_wk30.csv
+2025-08-01 10:12:14,492 - INFO - Loading FixedNetworkPerformance_2025-07-23.parquet
+2025-08-01 10:18:07,414 - INFO - Reading Shapefile...
+2025-08-01 10:18:38,927 - INFO - None
+2025-08-01 10:18:38,927 - INFO - Reading Barangay Town Tagging...
+2025-08-01 10:18:44,961 - INFO - Barangay Tagging shape: (42046, 6)
+2025-08-01 10:18:44,962 - INFO - Reading NAP Maps CSV...
+2025-08-01 10:20:12,090 - INFO - NAP Maps shape: (233651, 5)
+2025-08-01 10:20:12,091 - INFO - Output directory verified/created: /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly
+2025-08-01 10:20:12,145 - INFO - Files found: 7 -> ['FixedNetworkPerformance_2025-07-21.parquet', 'FixedNetworkPerformance_2025-07-22.parquet', 'FixedNetworkPerformance_2025-07-23.parquet', 'FixedNetworkPerformance_2025-07-24.parquet', 'FixedNetworkPerformance_2025-07-25.parquet', 'FixedNetworkPerformance_2025-07-26.parquet', 'FixedNetworkPerformance_2025-07-27.parquet']
+2025-08-01 10:20:12,146 - ERROR - ❌ Missing files for dates: []
+2025-08-01 10:20:12,146 - ERROR - ❌ Empty files detected: ['FixedNetworkPerformance_2025-07-23.parquet', 'FixedNetworkPerformance_2025-07-24.parquet', 'FixedNetworkPerformance_2025-07-25.parquet', 'FixedNetworkPerformance_2025-07-26.parquet', 'FixedNetworkPerformance_2025-07-27.parquet']
+2025-08-01 10:20:14,265 - INFO - Reading Shapefile...
+2025-08-01 10:20:46,488 - INFO - None
+2025-08-01 10:20:46,489 - INFO - Reading Barangay Town Tagging...
+2025-08-01 10:20:52,401 - INFO - Barangay Tagging shape: (42046, 6)
+2025-08-01 10:20:52,401 - INFO - Reading NAP Maps CSV...
+2025-08-01 10:22:21,089 - INFO - NAP Maps shape: (233651, 5)
+2025-08-01 10:22:21,089 - INFO - Output directory verified/created: /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly
+2025-08-01 10:22:21,089 - INFO - Files found: 7 -> ['FixedNetworkPerformance_2025-07-21.parquet', 'FixedNetworkPerformance_2025-07-22.parquet', 'FixedNetworkPerformance_2025-07-23.parquet', 'FixedNetworkPerformance_2025-07-24.parquet', 'FixedNetworkPerformance_2025-07-25.parquet', 'FixedNetworkPerformance_2025-07-26.parquet', 'FixedNetworkPerformance_2025-07-27.parquet']
+2025-08-01 10:22:21,090 - ERROR - ❌ Missing files for dates: []
+2025-08-01 10:22:21,090 - ERROR - ❌ Empty files detected: ['FixedNetworkPerformance_2025-07-23.parquet', 'FixedNetworkPerformance_2025-07-24.parquet', 'FixedNetworkPerformance_2025-07-25.parquet', 'FixedNetworkPerformance_2025-07-26.parquet', 'FixedNetworkPerformance_2025-07-27.parquet']
+2025-08-01 10:23:23,192 - INFO - Connected (version 2.0, client OpenSSH_for_Windows_7.7)
+2025-08-01 10:23:23,399 - INFO - Authentication (publickey) successful!
+2025-08-01 10:23:23,400 - INFO - ✅ SFTP connection established.
+2025-08-01 10:23:24,431 - INFO - [chan 0] Opened sftp connection (server version 3)
+2025-08-01 10:23:24,439 - INFO - Changed to remote OOKLA dir: /G:/Shared drives/NAI_DATA_STORE/data/raw/ookla_fixed_network_performance
+2025-08-01 10:23:29,554 - INFO - Downloaded: FixedNetworkPerformance_2025-07-14.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:23:34,185 - INFO - Downloaded: FixedNetworkPerformance_2025-07-15.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:23:41,712 - INFO - Downloaded: FixedNetworkPerformance_2025-07-16.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:23:43,666 - INFO - Downloaded: FixedNetworkPerformance_2025-07-17.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:23:48,305 - INFO - Downloaded: FixedNetworkPerformance_2025-07-18.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:23:52,551 - INFO - Downloaded: FixedNetworkPerformance_2025-07-19.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:23:54,351 - INFO - Downloaded: FixedNetworkPerformance_2025-07-20.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:23:54,352 - INFO - Total OOKLA files downloaded: 7
+2025-08-01 10:23:54,352 - INFO - ✅ All downloads finished into: /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:23:54,352 - INFO - [chan 0] sftp session closed.
+2025-08-01 10:23:54,886 - INFO - Reading Shapefile...
+2025-08-01 10:24:26,408 - INFO - None
+2025-08-01 10:24:26,408 - INFO - Reading Barangay Town Tagging...
+2025-08-01 10:24:33,046 - INFO - Barangay Tagging shape: (42046, 6)
+2025-08-01 10:24:33,046 - INFO - Reading NAP Maps CSV...
+2025-08-01 10:26:00,378 - INFO - NAP Maps shape: (233651, 5)
+2025-08-01 10:26:00,379 - INFO - Output directory verified/created: /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly
+2025-08-01 10:26:00,379 - INFO - Files found: 7 -> ['FixedNetworkPerformance_2025-07-14.parquet', 'FixedNetworkPerformance_2025-07-15.parquet', 'FixedNetworkPerformance_2025-07-16.parquet', 'FixedNetworkPerformance_2025-07-17.parquet', 'FixedNetworkPerformance_2025-07-18.parquet', 'FixedNetworkPerformance_2025-07-19.parquet', 'FixedNetworkPerformance_2025-07-20.parquet']
+2025-08-01 10:26:00,379 - INFO - ✅ All expected files found and valid for 7 days
+2025-08-01 10:26:00,379 - INFO - Processing FixedNetworkPerformance_2025-07-14.parquet
+2025-08-01 10:28:06,885 - INFO - Connected (version 2.0, client OpenSSH_for_Windows_7.7)
+2025-08-01 10:28:07,101 - INFO - Authentication (publickey) successful!
+2025-08-01 10:28:07,101 - INFO - ✅ SFTP connection established.
+2025-08-01 10:28:08,738 - INFO - [chan 0] Opened sftp connection (server version 3)
+2025-08-01 10:28:08,745 - INFO - Changed to remote OOKLA dir: /G:/Shared drives/NAI_DATA_STORE/data/raw/ookla_fixed_network_performance
+2025-08-01 10:28:10,900 - INFO - Downloaded: FixedNetworkPerformance_2025-07-14.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:28:12,642 - INFO - Downloaded: FixedNetworkPerformance_2025-07-15.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:28:14,569 - INFO - Downloaded: FixedNetworkPerformance_2025-07-16.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:28:16,404 - INFO - Downloaded: FixedNetworkPerformance_2025-07-17.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:28:18,265 - INFO - Downloaded: FixedNetworkPerformance_2025-07-18.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:28:19,972 - INFO - Downloaded: FixedNetworkPerformance_2025-07-19.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:28:21,338 - INFO - Downloaded: FixedNetworkPerformance_2025-07-20.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:28:21,338 - INFO - Total OOKLA files downloaded: 7
+2025-08-01 10:28:21,338 - INFO - ✅ All downloads finished into: /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:28:21,338 - INFO - [chan 0] sftp session closed.
+2025-08-01 10:28:21,848 - INFO - Reading Shapefile...
+2025-08-01 10:28:52,790 - INFO - None
+2025-08-01 10:28:52,790 - INFO - Reading Barangay Town Tagging...
+2025-08-01 10:28:58,753 - INFO - Barangay Tagging shape: (42046, 6)
+2025-08-01 10:28:58,753 - INFO - Reading NAP Maps CSV...
+2025-08-01 10:30:24,874 - INFO - NAP Maps shape: (233651, 5)
+2025-08-01 10:30:24,874 - INFO - Output directory verified/created: /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly
+2025-08-01 10:30:24,874 - INFO - Files found: 7 -> ['FixedNetworkPerformance_2025-07-14.parquet', 'FixedNetworkPerformance_2025-07-15.parquet', 'FixedNetworkPerformance_2025-07-16.parquet', 'FixedNetworkPerformance_2025-07-17.parquet', 'FixedNetworkPerformance_2025-07-18.parquet', 'FixedNetworkPerformance_2025-07-19.parquet', 'FixedNetworkPerformance_2025-07-20.parquet']
+2025-08-01 10:30:24,875 - INFO - ✅ All expected files found and valid for 7 days
+2025-08-01 10:30:24,875 - INFO - Processing FixedNetworkPerformance_2025-07-14.parquet
+2025-08-01 10:31:56,535 - INFO - ✅ FixedNetworkPerformance_2025-07-14.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_weekly_cs_wk29.csv
+2025-08-01 10:31:56,536 - INFO - Processing FixedNetworkPerformance_2025-07-15.parquet
+2025-08-01 10:33:21,272 - INFO - ✅ FixedNetworkPerformance_2025-07-15.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_weekly_cs_wk29.csv
+2025-08-01 10:33:21,272 - INFO - Processing FixedNetworkPerformance_2025-07-16.parquet
+2025-08-01 10:34:52,122 - INFO - ✅ FixedNetworkPerformance_2025-07-16.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_weekly_cs_wk29.csv
+2025-08-01 10:34:52,123 - INFO - Processing FixedNetworkPerformance_2025-07-17.parquet
+2025-08-01 10:36:19,852 - INFO - ✅ FixedNetworkPerformance_2025-07-17.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_weekly_cs_wk29.csv
+2025-08-01 10:36:19,852 - INFO - Processing FixedNetworkPerformance_2025-07-18.parquet
+2025-08-01 10:37:49,237 - INFO - ✅ FixedNetworkPerformance_2025-07-18.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_weekly_cs_wk29.csv
+2025-08-01 10:37:49,237 - INFO - Processing FixedNetworkPerformance_2025-07-19.parquet
+2025-08-01 10:39:05,349 - INFO - ✅ FixedNetworkPerformance_2025-07-19.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_weekly_cs_wk29.csv
+2025-08-01 10:39:05,349 - INFO - Processing FixedNetworkPerformance_2025-07-20.parquet
+2025-08-01 10:40:09,894 - INFO - ✅ FixedNetworkPerformance_2025-07-20.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_weekly_cs_wk29.csv
+2025-08-01 10:45:00,600 - INFO - Connected (version 2.0, client OpenSSH_for_Windows_7.7)
+2025-08-01 10:45:00,849 - INFO - Authentication (publickey) successful!
+2025-08-01 10:45:00,850 - INFO - ✅ SFTP connection established.
+2025-08-01 10:45:02,104 - INFO - [chan 0] Opened sftp connection (server version 3)
+2025-08-01 10:45:02,112 - INFO - Changed to remote OOKLA dir: /G:/Shared drives/NAI_DATA_STORE/data/raw/ookla_fixed_network_performance
+2025-08-01 10:45:04,615 - INFO - Downloaded: FixedNetworkPerformance_2025-07-21.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:45:06,675 - INFO - Downloaded: FixedNetworkPerformance_2025-07-22.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:45:12,206 - INFO - [chan 0] sftp session closed.
+2025-08-01 10:45:14,283 - INFO - Connected (version 2.0, client OpenSSH_for_Windows_7.7)
+2025-08-01 10:45:14,490 - INFO - Authentication (publickey) successful!
+2025-08-01 10:45:14,490 - INFO - ✅ SFTP connection established.
+2025-08-01 10:45:15,536 - INFO - [chan 0] Opened sftp connection (server version 3)
+2025-08-01 10:45:15,543 - INFO - Changed to remote OOKLA dir: /G:/Shared drives/NAI_DATA_STORE/data/raw/ookla_fixed_network_performance
+2025-08-01 10:45:18,172 - INFO - Downloaded: FixedNetworkPerformance_2025-07-21.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:45:20,297 - INFO - Downloaded: FixedNetworkPerformance_2025-07-22.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:45:22,475 - INFO - Downloaded: FixedNetworkPerformance_2025-07-23.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:45:22,490 - INFO - Downloaded: FixedNetworkPerformance_2025-07-24.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:45:22,688 - INFO - Downloaded: FixedNetworkPerformance_2025-07-25.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:45:22,705 - INFO - Downloaded: FixedNetworkPerformance_2025-07-26.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:45:22,720 - INFO - Downloaded: FixedNetworkPerformance_2025-07-27.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:45:22,720 - INFO - Total OOKLA files downloaded: 7
+2025-08-01 10:45:22,720 - INFO - ✅ All downloads finished into: /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 10:45:22,720 - INFO - [chan 0] sftp session closed.
+2025-08-01 10:45:23,256 - INFO - Reading Shapefile...
+2025-08-01 10:45:54,327 - INFO - None
+2025-08-01 10:45:54,327 - INFO - Reading Barangay Town Tagging...
+2025-08-01 10:46:00,767 - INFO - Barangay Tagging shape: (42046, 6)
+2025-08-01 10:46:00,767 - INFO - Reading NAP Maps CSV...
+2025-08-01 10:47:33,648 - INFO - NAP Maps shape: (233651, 5)
+2025-08-01 10:47:33,648 - INFO - Output directory verified/created: /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly
+2025-08-01 10:47:33,648 - INFO - Files found: 7 -> ['FixedNetworkPerformance_2025-07-21.parquet', 'FixedNetworkPerformance_2025-07-22.parquet', 'FixedNetworkPerformance_2025-07-23.parquet', 'FixedNetworkPerformance_2025-07-24.parquet', 'FixedNetworkPerformance_2025-07-25.parquet', 'FixedNetworkPerformance_2025-07-26.parquet', 'FixedNetworkPerformance_2025-07-27.parquet']
+2025-08-01 10:47:33,648 - ERROR - ❌ Missing files for dates: []
+2025-08-01 10:47:33,649 - ERROR - ❌ Empty files detected: ['FixedNetworkPerformance_2025-07-24.parquet', 'FixedNetworkPerformance_2025-07-25.parquet', 'FixedNetworkPerformance_2025-07-26.parquet', 'FixedNetworkPerformance_2025-07-27.parquet']
+2025-08-01 11:08:36,318 - INFO - Loading Data
+2025-08-01 11:08:49,073 - INFO - Loading Data
+2025-08-01 11:09:08,043 - INFO - Loading Data
+2025-08-01 11:09:43,055 - INFO - Adding WiFi Frequency Band Columns
+2025-08-01 11:09:43,152 - INFO - Calculating Metrics
+2025-08-01 11:09:43,294 - INFO - Aggregating by Town
+2025-08-01 11:09:43,788 - INFO - Merging DataFrames
+2025-08-01 11:09:43,859 - INFO - Saving output to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_overall_town_level_wk29.csv
+2025-08-01 11:09:43,859 - INFO - /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_overall_town_level_wk29.csv
+2025-08-01 11:09:43,891 - INFO - Done!
+2025-08-01 11:12:34,670 - INFO - Reading Shapefile...
+2025-08-01 11:13:07,223 - INFO - None
+2025-08-01 11:13:07,223 - INFO - Reading Barangay Town Tagging...
+2025-08-01 11:13:13,285 - INFO - Barangay Tagging shape: (42046, 6)
+2025-08-01 11:13:13,285 - INFO - Reading NAP Maps CSV...
+2025-08-01 11:14:42,557 - INFO - NAP Maps shape: (233651, 5)
+2025-08-01 11:14:42,557 - INFO - Output directory verified/created: /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly
+2025-08-01 11:14:42,557 - INFO - Files found: 7 -> ['FixedNetworkPerformance_2025-07-14.parquet', 'FixedNetworkPerformance_2025-07-15.parquet', 'FixedNetworkPerformance_2025-07-16.parquet', 'FixedNetworkPerformance_2025-07-17.parquet', 'FixedNetworkPerformance_2025-07-18.parquet', 'FixedNetworkPerformance_2025-07-19.parquet', 'FixedNetworkPerformance_2025-07-20.parquet']
+2025-08-01 11:14:42,558 - INFO - ✅ All expected files found and valid for 7 days
+2025-08-01 11:14:42,558 - INFO - Processing FixedNetworkPerformance_2025-07-14.parquet
+2025-08-01 11:16:16,165 - INFO - ✅ FixedNetworkPerformance_2025-07-14.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk29.csv
+2025-08-01 11:16:16,165 - INFO - Processing FixedNetworkPerformance_2025-07-15.parquet
+2025-08-01 11:17:42,205 - INFO - ✅ FixedNetworkPerformance_2025-07-15.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk29.csv
+2025-08-01 11:17:42,206 - INFO - Processing FixedNetworkPerformance_2025-07-16.parquet
+2025-08-01 11:19:14,878 - INFO - ✅ FixedNetworkPerformance_2025-07-16.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk29.csv
+2025-08-01 11:19:14,878 - INFO - Processing FixedNetworkPerformance_2025-07-17.parquet
+2025-08-01 11:20:44,620 - INFO - ✅ FixedNetworkPerformance_2025-07-17.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk29.csv
+2025-08-01 11:20:44,620 - INFO - Processing FixedNetworkPerformance_2025-07-18.parquet
+2025-08-01 11:22:16,415 - INFO - ✅ FixedNetworkPerformance_2025-07-18.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk29.csv
+2025-08-01 11:22:16,415 - INFO - Processing FixedNetworkPerformance_2025-07-19.parquet
+2025-08-01 11:23:35,830 - INFO - ✅ FixedNetworkPerformance_2025-07-19.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk29.csv
+2025-08-01 11:23:35,830 - INFO - Processing FixedNetworkPerformance_2025-07-20.parquet
+2025-08-01 11:24:42,663 - INFO - ✅ FixedNetworkPerformance_2025-07-20.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk29.csv
+2025-08-01 11:25:22,997 - INFO - Loading Data
+2025-08-01 11:25:57,173 - INFO - Adding WiFi Frequency Band Columns
+2025-08-01 11:25:57,278 - INFO - Calculating Metrics
+2025-08-01 11:25:57,434 - INFO - Aggregating by Town
+2025-08-01 11:30:47,465 - INFO - Loading Data
+2025-08-01 11:31:26,808 - INFO - Adding WiFi Frequency Band Columns
+2025-08-01 11:31:26,907 - INFO - Calculating Metrics
+2025-08-01 11:31:27,051 - INFO - Aggregating by Town
+2025-08-01 11:31:27,534 - INFO - Merging DataFrames
+2025-08-01 11:32:21,338 - INFO - Loading Data
+2025-08-01 11:33:01,001 - INFO - Adding WiFi Frequency Band Columns
+2025-08-01 11:33:01,099 - INFO - Calculating Metrics
+2025-08-01 11:33:01,242 - INFO - Aggregating by Town
+2025-08-01 11:33:01,724 - INFO - Merging DataFrames
+2025-08-01 11:42:39,903 - INFO - Loading Data
+2025-08-01 11:43:18,481 - INFO - Adding WiFi Frequency Band Columns
+2025-08-01 11:43:18,579 - INFO - Calculating Metrics
+2025-08-01 11:43:40,903 - INFO - Loading Data
+2025-08-01 11:44:20,107 - INFO - Adding WiFi Frequency Band Columns
+2025-08-01 11:44:20,205 - INFO - Calculating Metrics
+2025-08-01 11:44:20,343 - INFO - Aggregating by Town
+2025-08-01 11:44:20,831 - INFO - Merging DataFrames
+2025-08-01 11:45:08,431 - INFO - Loading Data
+2025-08-01 11:45:47,800 - INFO - Adding WiFi Frequency Band Columns
+2025-08-01 11:45:47,899 - INFO - Calculating Metrics
+2025-08-01 11:45:48,038 - INFO - Aggregating by Town
+2025-08-01 11:45:48,507 - INFO - Merging DataFrames
+2025-08-01 11:46:55,990 - INFO - Loading Data
+2025-08-01 11:47:35,211 - INFO - Adding WiFi Frequency Band Columns
+2025-08-01 11:47:35,308 - INFO - Calculating Metrics
+2025-08-01 11:47:35,465 - INFO - Aggregating by Town
+2025-08-01 11:47:36,008 - INFO - Merging DataFrames
+2025-08-01 11:47:47,775 - INFO - Loading Data
+2025-08-01 11:48:26,949 - INFO - Adding WiFi Frequency Band Columns
+2025-08-01 11:48:27,047 - INFO - Calculating Metrics
+2025-08-01 11:48:27,186 - INFO - Aggregating by Town
+2025-08-01 11:48:27,671 - INFO - Merging DataFrames
+2025-08-01 11:48:27,745 - INFO - Saving output to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_overall_town_level_wk29.csv
+2025-08-01 11:48:27,773 - INFO - Done!
+2025-08-01 11:49:44,650 - INFO - Adding WiFi Frequency Band Columns
+2025-08-01 11:49:44,753 - INFO - Calculating Metrics
+2025-08-01 12:46:41,754 - INFO - Reading file: /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_overall_town_level_wk29.csv
+2025-08-01 12:48:46,623 - INFO - Reading Shapefile...
+2025-08-01 12:49:17,624 - INFO - None
+2025-08-01 12:49:17,625 - INFO - Reading Barangay Town Tagging...
+2025-08-01 12:49:23,651 - INFO - Barangay Tagging shape: (42046, 6)
+2025-08-01 12:49:23,651 - INFO - Reading NAP Maps CSV...
+2025-08-01 12:50:53,553 - INFO - NAP Maps shape: (233651, 5)
+2025-08-01 12:50:53,553 - INFO - Output directory verified/created: /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly
+2025-08-01 12:50:53,554 - INFO - Files found: 7 -> ['FixedNetworkPerformance_2025-07-14.parquet', 'FixedNetworkPerformance_2025-07-15.parquet', 'FixedNetworkPerformance_2025-07-16.parquet', 'FixedNetworkPerformance_2025-07-17.parquet', 'FixedNetworkPerformance_2025-07-18.parquet', 'FixedNetworkPerformance_2025-07-19.parquet', 'FixedNetworkPerformance_2025-07-20.parquet']
+2025-08-01 12:50:53,554 - INFO - ✅ All expected files found and valid for 7 days
+2025-08-01 12:50:53,554 - INFO - Processing FixedNetworkPerformance_2025-07-14.parquet
+2025-08-01 12:52:29,682 - INFO - ✅ FixedNetworkPerformance_2025-07-14.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk29.csv
+2025-08-01 12:52:29,683 - INFO - Processing FixedNetworkPerformance_2025-07-15.parquet
+2025-08-01 12:53:57,963 - INFO - ✅ FixedNetworkPerformance_2025-07-15.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk29.csv
+2025-08-01 12:53:57,963 - INFO - Processing FixedNetworkPerformance_2025-07-16.parquet
+2025-08-01 12:55:32,059 - INFO - ✅ FixedNetworkPerformance_2025-07-16.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk29.csv
+2025-08-01 12:55:32,059 - INFO - Processing FixedNetworkPerformance_2025-07-17.parquet
+2025-08-01 12:57:03,089 - INFO - ✅ FixedNetworkPerformance_2025-07-17.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk29.csv
+2025-08-01 12:57:03,090 - INFO - Processing FixedNetworkPerformance_2025-07-18.parquet
+2025-08-01 12:58:37,286 - INFO - ✅ FixedNetworkPerformance_2025-07-18.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk29.csv
+2025-08-01 12:58:37,286 - INFO - Processing FixedNetworkPerformance_2025-07-19.parquet
+2025-08-01 12:59:57,666 - INFO - ✅ FixedNetworkPerformance_2025-07-19.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk29.csv
+2025-08-01 12:59:57,666 - INFO - Processing FixedNetworkPerformance_2025-07-20.parquet
+2025-08-01 13:01:07,021 - INFO - ✅ FixedNetworkPerformance_2025-07-20.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk29.csv
+2025-08-01 13:01:09,016 - INFO - Loading Data
+2025-08-01 13:01:49,003 - INFO - Adding WiFi Frequency Band Columns
+2025-08-01 13:01:49,107 - INFO - Calculating Metrics
+2025-08-01 13:01:49,261 - INFO - Aggregating by Town
+2025-08-01 13:01:49,807 - INFO - Merging DataFrames
+2025-08-01 13:01:49,889 - INFO - Saving output to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_overall_town_level_wk29.csv
+2025-08-01 13:01:49,919 - INFO - Done!
+2025-08-01 13:01:50,853 - INFO - Reading file: /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_overall_town_level_wk29.csv
+2025-08-01 13:01:50,865 - INFO - Filtering ISP = Globe and cleaning TERRITORY column...
+2025-08-01 13:01:50,869 - INFO - Pivoting data...
+2025-08-01 13:01:50,877 - INFO - Building final DataFrame for DB upload...
+2025-08-01 13:01:50,880 - INFO - Transformation complete.
+2025-08-01 13:01:50,882 - INFO - Saved output to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_cs_wk29.csv
+2025-08-01 13:08:47,083 - INFO - Reading file: /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_overall_town_level_wk29.csv
+2025-08-01 13:08:47,093 - INFO - Filtering ISP = Globe and cleaning TERRITORY column...
+2025-08-01 13:08:47,095 - INFO - Pivoting data...
+2025-08-01 13:08:47,100 - INFO - Building final DataFrame for DB upload...
+2025-08-01 13:08:47,103 - INFO - Transformation complete.
+2025-08-01 13:08:47,105 - INFO - Saved output to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_cs_wk29.csv
+2025-08-01 13:09:02,264 - INFO - Reading file: /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_overall_town_level_wk29.csv
+2025-08-01 13:09:02,274 - INFO - Filtering ISP = Globe and cleaning TERRITORY column...
+2025-08-01 13:09:02,277 - INFO - Pivoting data...
+2025-08-01 13:09:02,283 - INFO - Building final DataFrame for DB upload...
+2025-08-01 13:09:02,286 - INFO - Transformation complete.
+2025-08-01 13:09:02,286 - INFO -                             ID    KPI         created_time
+0  KPI_2025_2025_2025-07-14_T1  83.15  2025-08-01 13:09:02
+1  KPI_2025_2025_2025-07-14_T2  87.14  2025-08-01 13:09:02
+2  KPI_2025_2025_2025-07-14_T3  90.88  2025-08-01 13:09:02
+3  KPI_2025_2025_2025-07-14_T4  92.15  2025-08-01 13:09:02
+4  KPI_2025_2025_2025-07-14_T5  88.15  2025-08-01 13:09:02
+5  KPI_2025_2025_2025-07-14_T6  77.55  2025-08-01 13:09:02
+6  KPI_2025_2025_2025-07-14_T7  75.48  2025-08-01 13:09:02
+7  KPI_2025_2025_2025-07-14_T8  74.38  2025-08-01 13:09:02
+2025-08-01 13:09:02,296 - INFO - Saved output to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_cs_wk29.csv
+2025-08-01 13:09:10,249 - INFO - Reading file: /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_overall_town_level_wk29.csv
+2025-08-01 13:09:10,261 - INFO - Filtering ISP = Globe and cleaning TERRITORY column...
+2025-08-01 13:09:10,264 - INFO - Pivoting data...
+2025-08-01 13:09:10,269 - INFO - Building final DataFrame for DB upload...
+2025-08-01 13:09:10,273 - INFO - Transformation complete.
+2025-08-01 13:09:10,277 - INFO -                             ID    KPI         created_time
+0  KPI_2025_2025_2025-07-14_T1  83.15  2025-08-01 13:09:10
+1  KPI_2025_2025_2025-07-14_T2  87.14  2025-08-01 13:09:10
+2  KPI_2025_2025_2025-07-14_T3  90.88  2025-08-01 13:09:10
+3  KPI_2025_2025_2025-07-14_T4  92.15  2025-08-01 13:09:10
+4  KPI_2025_2025_2025-07-14_T5  88.15  2025-08-01 13:09:10
+5  KPI_2025_2025_2025-07-14_T6  77.55  2025-08-01 13:09:10
+6  KPI_2025_2025_2025-07-14_T7  75.48  2025-08-01 13:09:10
+7  KPI_2025_2025_2025-07-14_T8  74.38  2025-08-01 13:09:10
+2025-08-01 13:09:10,278 - INFO - Saved output to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_cs_wk29.csv
+2025-08-01 13:39:16,954 - INFO - Reading Shapefile...
+2025-08-01 13:39:50,294 - INFO - Reading Shapefile...
+2025-08-01 13:40:21,651 - INFO - None
+2025-08-01 13:40:21,651 - INFO - Reading Barangay Town Tagging...
+2025-08-01 13:40:28,110 - INFO - Barangay Tagging shape: (42046, 6)
+2025-08-01 13:40:28,111 - INFO - Reading NAP Maps CSV...
+2025-08-01 13:41:56,121 - INFO - NAP Maps shape: (233651, 5)
+2025-08-01 13:41:56,121 - INFO - Output directory verified/created: /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly
+2025-08-01 13:41:56,121 - INFO - Files found: 0 -> []
+2025-08-01 13:41:56,122 - ERROR - ❌ Missing files for dates: ['2025-07-07', '2025-07-08', '2025-07-09', '2025-07-10', '2025-07-11', '2025-07-12', '2025-07-13']
+2025-08-01 13:41:56,122 - ERROR - ❌ Empty files detected: []
+2025-08-01 13:41:58,043 - INFO - Loading Data
+2025-08-01 13:41:58,759 - INFO - Reading file: /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_overall_town_level_wk28.csv
+2025-08-01 13:45:31,937 - INFO - Connected (version 2.0, client OpenSSH_for_Windows_7.7)
+2025-08-01 13:45:32,163 - INFO - Authentication (publickey) successful!
+2025-08-01 13:45:32,164 - INFO - ✅ SFTP connection established.
+2025-08-01 13:45:33,385 - INFO - [chan 0] Opened sftp connection (server version 3)
+2025-08-01 13:45:33,392 - INFO - Changed to remote OOKLA dir: /G:/Shared drives/NAI_DATA_STORE/data/raw/ookla_fixed_network_performance
+2025-08-01 13:45:35,706 - INFO - Downloaded: FixedNetworkPerformance_2025-06-30.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 13:45:37,432 - INFO - Downloaded: FixedNetworkPerformance_2025-07-01.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 13:45:42,029 - INFO - Downloaded: FixedNetworkPerformance_2025-07-02.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 13:45:43,781 - INFO - Downloaded: FixedNetworkPerformance_2025-07-03.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 13:45:45,461 - INFO - Downloaded: FixedNetworkPerformance_2025-07-04.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 13:45:47,001 - INFO - Downloaded: FixedNetworkPerformance_2025-07-05.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 13:45:48,375 - INFO - Downloaded: FixedNetworkPerformance_2025-07-06.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 13:45:48,376 - INFO - Total OOKLA files downloaded: 7
+2025-08-01 13:45:48,376 - INFO - ✅ All downloads finished into: /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 13:45:48,376 - INFO - [chan 0] sftp session closed.
+2025-08-01 13:45:48,937 - INFO - Reading Shapefile...
+2025-08-01 13:46:19,876 - INFO - None
+2025-08-01 13:46:19,876 - INFO - Reading Barangay Town Tagging...
+2025-08-01 13:46:26,149 - INFO - Barangay Tagging shape: (42046, 6)
+2025-08-01 13:46:26,150 - INFO - Reading NAP Maps CSV...
+2025-08-01 13:47:53,870 - INFO - NAP Maps shape: (233651, 5)
+2025-08-01 13:47:53,870 - INFO - Output directory verified/created: /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly
+2025-08-01 13:47:53,870 - INFO - Files found: 7 -> ['FixedNetworkPerformance_2025-06-30.parquet', 'FixedNetworkPerformance_2025-07-01.parquet', 'FixedNetworkPerformance_2025-07-02.parquet', 'FixedNetworkPerformance_2025-07-03.parquet', 'FixedNetworkPerformance_2025-07-04.parquet', 'FixedNetworkPerformance_2025-07-05.parquet', 'FixedNetworkPerformance_2025-07-06.parquet']
+2025-08-01 13:47:53,871 - INFO - ✅ All expected files found and valid for 7 days
+2025-08-01 13:47:53,871 - INFO - Processing FixedNetworkPerformance_2025-06-30.parquet
+2025-08-01 13:49:38,510 - INFO - ✅ FixedNetworkPerformance_2025-06-30.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk27.csv
+2025-08-01 13:49:38,510 - INFO - Processing FixedNetworkPerformance_2025-07-01.parquet
+2025-08-01 13:51:10,734 - INFO - ✅ FixedNetworkPerformance_2025-07-01.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk27.csv
+2025-08-01 13:51:10,734 - INFO - Processing FixedNetworkPerformance_2025-07-02.parquet
+2025-08-01 13:52:41,345 - INFO - ✅ FixedNetworkPerformance_2025-07-02.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk27.csv
+2025-08-01 13:52:41,345 - INFO - Processing FixedNetworkPerformance_2025-07-03.parquet
+2025-08-01 13:54:14,998 - INFO - ✅ FixedNetworkPerformance_2025-07-03.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk27.csv
+2025-08-01 13:54:14,998 - INFO - Processing FixedNetworkPerformance_2025-07-04.parquet
+2025-08-01 13:55:35,456 - INFO - ✅ FixedNetworkPerformance_2025-07-04.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk27.csv
+2025-08-01 13:55:35,456 - INFO - Processing FixedNetworkPerformance_2025-07-05.parquet
+2025-08-01 13:56:55,742 - INFO - ✅ FixedNetworkPerformance_2025-07-05.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk27.csv
+2025-08-01 13:56:55,742 - INFO - Processing FixedNetworkPerformance_2025-07-06.parquet
+2025-08-01 13:58:08,217 - INFO - ✅ FixedNetworkPerformance_2025-07-06.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk27.csv
+2025-08-01 14:00:21,710 - INFO - Connected (version 2.0, client OpenSSH_for_Windows_7.7)
+2025-08-01 14:00:21,923 - INFO - Authentication (publickey) successful!
+2025-08-01 14:00:21,924 - INFO - ✅ SFTP connection established.
+2025-08-01 14:00:23,014 - INFO - [chan 0] Opened sftp connection (server version 3)
+2025-08-01 14:00:23,021 - INFO - Changed to remote OOKLA dir: /G:/Shared drives/NAI_DATA_STORE/data/raw/ookla_fixed_network_performance
+2025-08-01 14:00:25,285 - INFO - Downloaded: FixedNetworkPerformance_2025-06-30.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:00:27,069 - INFO - Downloaded: FixedNetworkPerformance_2025-07-01.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:00:28,867 - INFO - Downloaded: FixedNetworkPerformance_2025-07-02.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:00:30,725 - INFO - Downloaded: FixedNetworkPerformance_2025-07-03.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:00:32,347 - INFO - Downloaded: FixedNetworkPerformance_2025-07-04.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:00:34,107 - INFO - Downloaded: FixedNetworkPerformance_2025-07-05.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:00:35,484 - INFO - Downloaded: FixedNetworkPerformance_2025-07-06.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:00:35,484 - INFO - Total OOKLA files downloaded: 7
+2025-08-01 14:00:35,485 - INFO - ✅ All downloads finished into: /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:00:35,485 - INFO - [chan 0] sftp session closed.
+2025-08-01 14:00:36,022 - INFO - Reading Shapefile...
+2025-08-01 14:02:20,697 - INFO - Connected (version 2.0, client OpenSSH_for_Windows_7.7)
+2025-08-01 14:02:20,918 - INFO - Authentication (publickey) successful!
+2025-08-01 14:02:20,919 - INFO - ✅ SFTP connection established.
+2025-08-01 14:02:22,033 - INFO - [chan 0] Opened sftp connection (server version 3)
+2025-08-01 14:02:22,040 - INFO - Changed to remote OOKLA dir: /G:/Shared drives/NAI_DATA_STORE/data/raw/ookla_fixed_network_performance
+2025-08-01 14:02:24,107 - INFO - Downloaded: FixedNetworkPerformance_2025-06-16.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:02:25,869 - INFO - Downloaded: FixedNetworkPerformance_2025-06-17.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:02:27,695 - INFO - Downloaded: FixedNetworkPerformance_2025-06-18.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:02:29,332 - INFO - Downloaded: FixedNetworkPerformance_2025-06-19.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:02:31,645 - INFO - Downloaded: FixedNetworkPerformance_2025-06-20.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:02:33,543 - INFO - Downloaded: FixedNetworkPerformance_2025-06-21.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:02:34,797 - INFO - Downloaded: FixedNetworkPerformance_2025-06-22.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:02:34,797 - INFO - Total OOKLA files downloaded: 7
+2025-08-01 14:02:34,797 - INFO - ✅ All downloads finished into: /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:02:34,797 - INFO - [chan 0] sftp session closed.
+2025-08-01 14:02:35,297 - INFO - Reading Shapefile...
+2025-08-01 14:03:06,819 - INFO - None
+2025-08-01 14:03:06,819 - INFO - Reading Barangay Town Tagging...
+2025-08-01 14:03:12,879 - INFO - Barangay Tagging shape: (42046, 6)
+2025-08-01 14:03:12,879 - INFO - Reading NAP Maps CSV...
+2025-08-01 14:04:40,962 - INFO - NAP Maps shape: (233651, 5)
+2025-08-01 14:04:40,963 - INFO - Output directory verified/created: /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly
+2025-08-01 14:04:40,963 - INFO - Files found: 7 -> ['FixedNetworkPerformance_2025-06-16.parquet', 'FixedNetworkPerformance_2025-06-17.parquet', 'FixedNetworkPerformance_2025-06-18.parquet', 'FixedNetworkPerformance_2025-06-19.parquet', 'FixedNetworkPerformance_2025-06-20.parquet', 'FixedNetworkPerformance_2025-06-21.parquet', 'FixedNetworkPerformance_2025-06-22.parquet']
+2025-08-01 14:04:40,964 - INFO - ✅ All expected files found and valid for 7 days
+2025-08-01 14:04:40,964 - INFO - Processing FixedNetworkPerformance_2025-06-16.parquet
+2025-08-01 14:06:14,816 - INFO - ✅ FixedNetworkPerformance_2025-06-16.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk25.csv
+2025-08-01 14:06:14,816 - INFO - Processing FixedNetworkPerformance_2025-06-17.parquet
+2025-08-01 14:07:47,771 - INFO - ✅ FixedNetworkPerformance_2025-06-17.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk25.csv
+2025-08-01 14:07:47,771 - INFO - Processing FixedNetworkPerformance_2025-06-18.parquet
+2025-08-01 14:09:20,318 - INFO - ✅ FixedNetworkPerformance_2025-06-18.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk25.csv
+2025-08-01 14:09:20,318 - INFO - Processing FixedNetworkPerformance_2025-06-19.parquet
+2025-08-01 14:10:46,204 - INFO - ✅ FixedNetworkPerformance_2025-06-19.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk25.csv
+2025-08-01 14:10:46,204 - INFO - Processing FixedNetworkPerformance_2025-06-20.parquet
+2025-08-01 14:12:39,017 - INFO - ✅ FixedNetworkPerformance_2025-06-20.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk25.csv
+2025-08-01 14:12:39,018 - INFO - Processing FixedNetworkPerformance_2025-06-21.parquet
+2025-08-01 14:13:50,081 - INFO - ✅ FixedNetworkPerformance_2025-06-21.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk25.csv
+2025-08-01 14:13:50,081 - INFO - Processing FixedNetworkPerformance_2025-06-22.parquet
+2025-08-01 14:14:53,370 - INFO - ✅ FixedNetworkPerformance_2025-06-22.parquet done & appended to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/tagged_fixed_network_performance_for_wk25.csv
+2025-08-01 14:14:55,371 - INFO - Loading Data
+2025-08-01 14:15:34,972 - INFO - Adding WiFi Frequency Band Columns
+2025-08-01 14:15:35,079 - INFO - Calculating Metrics
+2025-08-01 14:15:35,231 - INFO - Aggregating by Town
+2025-08-01 14:15:35,703 - INFO - Merging DataFrames
+2025-08-01 14:15:35,782 - INFO - Saving output to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_overall_town_level_wk25.csv
+2025-08-01 14:15:35,810 - INFO - Done!
+2025-08-01 14:15:36,736 - INFO - Reading file: /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_overall_town_level_wk25.csv
+2025-08-01 14:15:36,745 - INFO - Filtering ISP = Globe and cleaning TERRITORY column...
+2025-08-01 14:15:36,748 - INFO - Pivoting data...
+2025-08-01 14:15:36,753 - INFO - Building final DataFrame for DB upload...
+2025-08-01 14:15:36,756 - INFO - Transformation complete.
+2025-08-01 14:15:36,760 - INFO -                             ID    KPI         created_time
+0  KPI_2025_2025_2025-06-16_T1  84.42  2025-08-01 14:15:36
+1  KPI_2025_2025_2025-06-16_T2  89.26  2025-08-01 14:15:36
+2  KPI_2025_2025_2025-06-16_T3  90.83  2025-08-01 14:15:36
+3  KPI_2025_2025_2025-06-16_T4  91.76  2025-08-01 14:15:36
+4  KPI_2025_2025_2025-06-16_T5  88.43  2025-08-01 14:15:36
+5  KPI_2025_2025_2025-06-16_T6  76.07  2025-08-01 14:15:36
+6  KPI_2025_2025_2025-06-16_T7  76.64  2025-08-01 14:15:36
+7  KPI_2025_2025_2025-06-16_T8  74.75  2025-08-01 14:15:36
+2025-08-01 14:15:36,762 - INFO - Saved output to /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_cs_wk25.csv
+2025-08-01 14:16:33,730 - INFO - Connected (version 2.0, client OpenSSH_for_Windows_7.7)
+2025-08-01 14:16:33,944 - INFO - Authentication (publickey) successful!
+2025-08-01 14:16:33,944 - INFO - ✅ SFTP connection established.
+2025-08-01 14:16:35,079 - INFO - [chan 0] Opened sftp connection (server version 3)
+2025-08-01 14:16:35,086 - INFO - Changed to remote OOKLA dir: /G:/Shared drives/NAI_DATA_STORE/data/raw/ookla_fixed_network_performance
+2025-08-01 14:16:37,172 - INFO - Downloaded: FixedNetworkPerformance_2025-06-23.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:16:37,300 - INFO - Downloaded: FixedNetworkPerformance_2025-06-24.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:16:42,383 - INFO - Downloaded: FixedNetworkPerformance_2025-06-25.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:16:44,091 - INFO - Downloaded: FixedNetworkPerformance_2025-06-26.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:16:46,027 - INFO - Downloaded: FixedNetworkPerformance_2025-06-27.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:16:47,836 - INFO - Downloaded: FixedNetworkPerformance_2025-06-28.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:16:49,311 - INFO - Downloaded: FixedNetworkPerformance_2025-06-29.parquet -> /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:16:49,311 - INFO - Total OOKLA files downloaded: 7
+2025-08-01 14:16:49,311 - INFO - ✅ All downloads finished into: /apps/DASHBOARD/FIXED_OKR2/INPUT/weekly
+2025-08-01 14:16:49,311 - INFO - [chan 0] sftp session closed.
+2025-08-01 14:16:49,837 - INFO - Reading Shapefile...
+2025-08-01 14:17:22,045 - INFO - None
+2025-08-01 14:17:22,045 - INFO - Reading Barangay Town Tagging...
+2025-08-01 14:17:28,359 - INFO - Barangay Tagging shape: (42046, 6)
+2025-08-01 14:17:28,360 - INFO - Reading NAP Maps CSV...
+2025-08-01 14:18:56,597 - INFO - NAP Maps shape: (233651, 5)
+2025-08-01 14:18:56,597 - INFO - Output directory verified/created: /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly
+2025-08-01 14:18:56,598 - INFO - Files found: 7 -> ['FixedNetworkPerformance_2025-06-23.parquet', 'FixedNetworkPerformance_2025-06-24.parquet', 'FixedNetworkPerformance_2025-06-25.parquet', 'FixedNetworkPerformance_2025-06-26.parquet', 'FixedNetworkPerformance_2025-06-27.parquet', 'FixedNetworkPerformance_2025-06-28.parquet', 'FixedNetworkPerformance_2025-06-29.parquet']
+2025-08-01 14:18:56,598 - ERROR - ❌ Missing files for dates: []
+2025-08-01 14:18:56,598 - ERROR - ❌ Empty files detected: ['FixedNetworkPerformance_2025-06-24.parquet']
+2025-08-01 14:18:58,565 - INFO - Loading Data
+2025-08-01 14:18:59,241 - INFO - Reading file: /apps/DASHBOARD/FIXED_OKR2/OUTPUT/weekly/ookla_fixed_overall_town_level_wk26.csv

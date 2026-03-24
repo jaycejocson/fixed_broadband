@@ -1,0 +1,157 @@
+﻿Provider,Location,Aggregate Date,Test Count,Sample Count,Platform,Technology Type,Metric Type,User Count,Consistency (%)
+Globe,Philippines,Dec 2024,1436008,260978,all,N/A,Consistency (%),393927,81.9
+Globe,"Metro Manila, Philippines",Dec 2024,325485,68115,all,N/A,Consistency (%),103288,88.51
+Globe,NLZ,Dec 2024,186858,33395,all,N/A,Consistency (%),52949,83.3807
+Globe,SLZ,Dec 2024,211081,42737,all,N/A,Consistency (%),64374,86.7749
+Globe,VIS,Dec 2024,259858,42232,all,N/A,Consistency (%),63353,76.9559
+Globe,MIN,Dec 2024,281013,45959,all,N/A,Consistency (%),67554,73.2501
+Globe,T1 - NCL1,Dec 2024,125475,22960,all,N/A,Consistency (%),37570,82.1037
+Globe,T2 - NCL2,Dec 2024,61267,11404,all,N/A,Consistency (%),16913,85.9611
+Globe,T4 - SGMA Cebu,Dec 2024,129274,28292,all,N/A,Consistency (%),43181,87.9224
+Globe,T5 - SLZ,Dec 2024,176454,35207,all,N/A,Consistency (%),53682,86.5254
+Globe,T7 - South MIN,Dec 2024,110294,19025,all,N/A,Consistency (%),27368,76.5572
+Globe,T8 - Northwest MIN,Dec 2024,162371,27255,all,N/A,Consistency (%),41692,71.1172
+Globe,Philippines,Jan 2025,1592805,296056,all,N/A,Consistency (%),433365,82.33
+Globe,"Metro Manila, Philippines",Jan 2025,357911,77186,all,N/A,Consistency (%),113859,89.12
+Globe,NLZ,Jan 2025,209010,37242,all,N/A,Consistency (%),59469,84.257
+Globe,SLZ,Jan 2025,233976,48741,all,N/A,Consistency (%),73104,87.0643
+Globe,VIS,Jan 2025,272554,45939,all,N/A,Consistency (%),69528,78.7457
+Globe,MIN,Jan 2025,327516,54644,all,N/A,Consistency (%),80059,72.3044
+Globe,T1 - NCL1,Jan 2025,139780,25885,all,N/A,Consistency (%),42478,83.2219
+Globe,T2 - NCL2,Jan 2025,69172,12693,all,N/A,Consistency (%),19260,86.5359
+Globe,T4 - SGMA Cebu,Jan 2025,132127,29679,all,N/A,Consistency (%),44644,88.5609
+Globe,T5 - SLZ,Jan 2025,193507,40002,all,N/A,Consistency (%),60395,87.2081
+Globe,T7 - South MIN,Jan 2025,122019,21308,all,N/A,Consistency (%),30414,78.2288
+Globe,T8 - Northwest MIN,Jan 2025,193802,33136,all,N/A,Consistency (%),50252,68.8104
+Globe,Philippines,Feb 2025,1517564,287442,all,N/A,Consistency (%),417817,82.58
+Globe,"Metro Manila, Philippines",Feb 2025,364848,76671,all,N/A,Consistency (%),115381,89.08
+Globe,NLZ,Feb 2025,190980,35251,all,N/A,Consistency (%),55978,84.7352
+Globe,SLZ,Feb 2025,218433,46694,all,N/A,Consistency (%),68870,87.1525
+Globe,VIS,Feb 2025,254510,44300,all,N/A,Consistency (%),65598,78.1377
+Globe,MIN,Feb 2025,299088,52083,all,N/A,Consistency (%),75180,75.3816
+Globe,T1 - NCL1,Feb 2025,124498,24155,all,N/A,Consistency (%),38383,83.7135
+Globe,T2 - NCL2,Feb 2025,66422,12471,all,N/A,Consistency (%),19092,86.8976
+Globe,T4 - SGMA Cebu,Feb 2025,135120,29191,all,N/A,Consistency (%),44363,88.2909
+Globe,T5 - SLZ,Feb 2025,183548,39047,all,N/A,Consistency (%),58310,87.0797
+Globe,T7 - South MIN,Feb 2025,113027,20559,all,N/A,Consistency (%),29069,79.9504
+Globe,T8 - Northwest MIN,Feb 2025,176185,31519,all,N/A,Consistency (%),47430,72.6609
+Globe,Philippines,Mar 2025,1669276,307826,all,N/A,Consistency (%),440249,83.69
+Globe,"Metro Manila, Philippines",Mar 2025,427569,88995,all,N/A,Consistency (%),129176,89.84
+Globe,NLZ,Mar 2025,214113,36974,all,N/A,Consistency (%),58696,85.6359
+Globe,SLZ,Mar 2025,240637,49951,all,N/A,Consistency (%),74961,88.3446
+Globe,VIS,Mar 2025,278313,46637,all,N/A,Consistency (%),67557,78.0946
+Globe,MIN,Mar 2025,298079,50469,all,N/A,Consistency (%),72178,77.3663
+Globe,T1 - NCL1,Mar 2025,138390,24828,all,N/A,Consistency (%),39226,84.8236
+Globe,T2 - NCL2,Mar 2025,75690,13587,all,N/A,Consistency (%),21012,87.2893
+Globe,T4 - SGMA Cebu,Mar 2025,168417,35563,all,N/A,Consistency (%),53005,89.9952
+Globe,T5 - SLZ,Mar 2025,203245,41979,all,N/A,Consistency (%),63489,88.1989
+Globe,T7 - South MIN,Mar 2025,122931,21872,all,N/A,Consistency (%),30465,81.026
+Globe,T8 - Northwest MIN,Mar 2025,166555,28776,all,N/A,Consistency (%),42672,74.7324
+Globe,Philippines,Apr 2025,1509978,282866,all,N/A,Consistency (%),414094,83.37
+Globe,"Metro Manila, Philippines",Apr 2025,365119,77583,all,N/A,Consistency (%),114318,89.38
+Globe,NLZ,Apr 2025,194312,35310,all,N/A,Consistency (%),55878,85.194
+Globe,SLZ,Apr 2025,209913,44713,all,N/A,Consistency (%),66481,87.6054
+Globe,VIS,Apr 2025,280981,47507,all,N/A,Consistency (%),70309,77.1444
+Globe,MIN,Apr 2025,277146,48321,all,N/A,Consistency (%),69749,78.9408
+Globe,T1 - NCL1,Apr 2025,123746,23451,all,N/A,Consistency (%),37063,84.2949
+Globe,T2 - NCL2,Apr 2025,70431,13169,all,N/A,Consistency (%),19999,86.9998
+Globe,T4 - SGMA Cebu,Apr 2025,146342,32234,all,N/A,Consistency (%),48058,88.5307
+Globe,T5 - SLZ,Apr 2025,176695,37474,all,N/A,Consistency (%),56331,87.3619
+Globe,T7 - South MIN,Apr 2025,118038,21660,all,N/A,Consistency (%),30724,81.0065
+Globe,T8 - Northwest MIN,Apr 2025,153421,27011,all,N/A,Consistency (%),39547,77.387
+Globe,Philippines,May 2025,1553185,300134,all,N/A,Consistency (%),437058,84.35
+Globe,"Metro Manila, Philippines",May 2025,373521,80972,all,N/A,Consistency (%),117089,89.41
+Globe,NLZ,May 2025,193705,36802,all,N/A,Consistency (%),57281,85.5687
+Globe,SLZ,May 2025,214654,46516,all,N/A,Consistency (%),68925,87.8536
+Globe,VIS,May 2025,279878,51027,all,N/A,Consistency (%),74995,79.7558
+Globe,MIN,May 2025,314131,56356,all,N/A,Consistency (%),79999,80.3535
+Globe,T1 - NCL1,May 2025,121964,24209,all,N/A,Consistency (%),37740,84.7371
+Globe,T2 - NCL2,May 2025,71293,13843,all,N/A,Consistency (%),21077,87.2499
+Globe,T4 - SGMA Cebu,May 2025,153326,34500,all,N/A,Consistency (%),51452,88.6319
+Globe,T5 - SLZ,May 2025,179509,39076,all,N/A,Consistency (%),58596,87.5806
+Globe,T7 - South MIN,May 2025,143309,26707,all,N/A,Consistency (%),36553,82.6375
+Globe,T8 - Northwest MIN,May 2025,163994,30103,all,N/A,Consistency (%),44279,78.1783
+Globe,Philippines,Jun 2025,1588556,303744,all,N/A,Consistency (%),445472,85.33
+Globe,"Metro Manila, Philippines",Jun 2025,404069,85024,all,N/A,Consistency (%),121478,90.12
+Globe,NLZ,Jun 2025,218110,40501,all,N/A,Consistency (%),63405,86.9608
+Globe,SLZ,Jun 2025,234190,49624,all,N/A,Consistency (%),74134,88.2617
+Globe,VIS,Jun 2025,263242,47560,all,N/A,Consistency (%),69496,80.3532
+Globe,MIN,Jun 2025,293881,52124,all,N/A,Consistency (%),74901,80.6059
+Globe,T1 - NCL1,Jun 2025,134194,26242,all,N/A,Consistency (%),42946,85.9119
+Globe,T2 - NCL2,Jun 2025,83883,16053,all,N/A,Consistency (%),24472,88.8245
+Globe,T4 - SGMA Cebu,Jun 2025,164088,35995,all,N/A,Consistency (%),54174,89.8791
+Globe,T5 - SLZ,Jun 2025,195838,41637,all,N/A,Consistency (%),62768,88.0539
+Globe,T7 - South MIN,Jun 2025,127122,23517,all,N/A,Consistency (%),32897,81.8302
+Globe,T8 - Northwest MIN,Jun 2025,160085,28764,all,N/A,Consistency (%),42951,79.742
+Globe,Philippines,Jul 2025,1658876,308801,all,N/A,Consistency (%),466159,85.4
+Globe,"Metro Manila, Philippines",Jul 2025,432253,88389,all,N/A,Consistency (%),133955,90.55
+Globe,NLZ,Jul 2025,233893,41200,all,N/A,Consistency (%),65709,86.3811
+Globe,SLZ,Jul 2025,247572,51001,all,N/A,Consistency (%),76077,88.6179
+Globe,VIS,Jul 2025,275031,48700,all,N/A,Consistency (%),71616,79.9692
+Globe,MIN,Jul 2025,298294,52566,all,N/A,Consistency (%),73838,80.9535
+Globe,T1 - NCL1,Jul 2025,144248,27091,all,N/A,Consistency (%),44060,85.1648
+Globe,T2 - NCL2,Jul 2025,89612,16217,all,N/A,Consistency (%),25412,88.808
+Globe,T4 - SGMA Cebu,Jul 2025,171384,36468,all,N/A,Consistency (%),55884,91.1703
+Globe,T5 - SLZ,Jul 2025,206475,42812,all,N/A,Consistency (%),65087,88.5943
+Globe,T7 - South MIN,Jul 2025,132969,24777,all,N/A,Consistency (%),35084,82.4394
+Globe,T8 - Northwest MIN,Jul 2025,159322,28337,all,N/A,Consistency (%),41282,79.6485
+Globe,Philippines,Aug 2025,1540760,295823,all,N/A,Consistency (%),450352,87.02
+Globe,"Metro Manila, Philippines",Aug 2025,392616,82999,all,N/A,Consistency (%),127010,91.18
+Globe,NLZ,Aug 2025,216380,40126,all,N/A,Consistency (%),63024,87.933
+Globe,SLZ,Aug 2025,243120,49543,all,N/A,Consistency (%),74177,89.3264
+Globe,VIS,Aug 2025,289398,51325,all,N/A,Consistency (%),75729,82.9128
+Globe,MIN,Aug 2025,251799,49429,all,N/A,Consistency (%),71492,84.9643
+Globe,T1 - NCL1,Aug 2025,138390,27786,all,N/A,Consistency (%),44664,87.4793
+Globe,T2 - NCL2,Aug 2025,77975,14095,all,N/A,Consistency (%),21735,88.9039
+Globe,T4 - SGMA Cebu,Aug 2025,139110,30192,all,N/A,Consistency (%),46532,92.0939
+Globe,T5 - SLZ,Aug 2025,204228,41640,all,N/A,Consistency (%),63172,89.1186
+Globe,T7 - South MIN,Aug 2025,126742,25895,all,N/A,Consistency (%),36901,86.6075
+Globe,T8 - Northwest MIN,Aug 2025,120885,24118,all,N/A,Consistency (%),34623,83.1081
+Globe,Philippines,Sep 2025,1289791,251849,all,N/A,Consistency (%),370135,88.92
+Globe,"Metro Manila, Philippines",Sep 2025,349278,74443,all,N/A,Consistency (%),111787,91.34
+Globe,NLZ,Sep 2025,175333,33617,all,N/A,Consistency (%),52849,89.7909
+Globe,SLZ,Sep 2025,212136,43602,all,N/A,Consistency (%),64375,90.3697
+Globe,VIS,Sep 2025,243629,44912,all,N/A,Consistency (%),65837,85.4493
+Globe,MIN,Sep 2025,197397,39050,all,N/A,Consistency (%),55606,88.4891
+Globe,T1 - NCL1,Sep 2025,118561,24136,all,N/A,Consistency (%),37941,89.816
+Globe,T2 - NCL2,Sep 2025,56763,10666,all,N/A,Consistency (%),16019,89.5743
+Globe,T4 - SGMA Cebu,Sep 2025,120648,26332,all,N/A,Consistency (%),39693,92.0439
+Globe,T5 - SLZ,Sep 2025,179489,37080,all,N/A,Consistency (%),55574,90.3047
+Globe,T7 - South MIN,Sep 2025,101351,21378,all,N/A,Consistency (%),29475,90.1254
+Globe,T8 - Northwest MIN,Sep 2025,93726,18087,all,N/A,Consistency (%),26268,86.6645
+Globe,Philippines,Oct 2025,1350071,261795,all,N/A,Consistency (%),383534,89.61
+Globe,"Metro Manila, Philippines",Oct 2025,366315,77801,all,N/A,Consistency (%),117731,92.28
+Globe,NLZ,Oct 2025,181980,33470,all,N/A,Consistency (%),51839,89.9851
+Globe,SLZ,Oct 2025,227785,45410,all,N/A,Consistency (%),67321,89.6014
+Globe,VIS,Oct 2025,241738,46110,all,N/A,Consistency (%),67571,87.6513
+Globe,MIN,Oct 2025,214138,42067,all,N/A,Consistency (%),60011,88.9866
+Globe,T1 - NCL1,Oct 2025,128928,25411,all,N/A,Consistency (%),40185,89.9965
+Globe,T2 - NCL2,Oct 2025,53044,9120,all,N/A,Consistency (%),13645,89.7807
+Globe,T4 - SGMA Cebu,Oct 2025,128493,28102,all,N/A,Consistency (%),42824,92.577
+Globe,T5 - SLZ,Oct 2025,195422,39215,all,N/A,Consistency (%),59427,89.119
+Globe,T7 - South MIN,Oct 2025,113546,23604,all,N/A,Consistency (%),32507,90.0864
+Globe,T8 - Northwest MIN,Oct 2025,98326,19087,all,N/A,Consistency (%),27336,87.5255
+Globe,Philippines,Nov 2025,1180603,236177,all,N/A,Consistency (%),347825,88.34
+Globe,"Metro Manila, Philippines",Nov 2025,310674,68649,all,N/A,Consistency (%),102083,92.01
+Globe,NLZ,Nov 2025,170661,33352,all,N/A,Consistency (%),51183,90.5043
+Globe,SLZ,Nov 2025,183341,38277,all,N/A,Consistency (%),56862,90.0306
+Globe,VIS,Nov 2025,192082,39465,all,N/A,Consistency (%),58034,88.1591
+Globe,MIN,Nov 2025,228203,40948,all,N/A,Consistency (%),57925,81.5229
+Globe,T1 - NCL1,Nov 2025,122169,25242,all,N/A,Consistency (%),39772,90.4841
+Globe,T2 - NCL2,Nov 2025,48466,8977,all,N/A,Consistency (%),12431,90.2974
+Globe,T4 - SGMA Cebu,Nov 2025,110278,25142,all,N/A,Consistency (%),37218,92.5344
+Globe,T5 - SLZ,Nov 2025,156513,33000,all,N/A,Consistency (%),50022,89.8515
+Globe,T7 - South MIN,Nov 2025,137721,24201,all,N/A,Consistency (%),33503,78.8438
+Globe,T8 - Northwest MIN,Nov 2025,88297,17565,all,N/A,Consistency (%),25034,84.9587
+Globe,Philippines,Dec 2025,1075778,216236,all,N/A,Consistency (%),315570,89.26
+Globe,"Metro Manila, Philippines",Dec 2025,287523,64144,all,N/A,Consistency (%),99596,91.65
+Globe,NLZ,Dec 2025,155925,30146,all,N/A,Consistency (%),48524,90.5427
+Globe,SLZ,Dec 2025,161560,34942,all,N/A,Consistency (%),50283,91.1883
+Globe,VIS,Dec 2025,182593,36705,all,N/A,Consistency (%),54776,88.2823
+Globe,MIN,Dec 2025,197408,37073,all,N/A,Consistency (%),54003,85.6823
+Globe,T1 - NCL1,Dec 2025,109302,22120,all,N/A,Consistency (%),36553,90.5244
+Globe,T2 - NCL2,Dec 2025,46616,8699,all,N/A,Consistency (%),12517,90.3437
+Globe,T4 - SGMA Cebu,Dec 2025,99773,23213,all,N/A,Consistency (%),35463,91.7719
+Globe,T5 - SLZ,Dec 2025,139272,30535,all,N/A,Consistency (%),45129,91.1544
+Globe,T7 - South MIN,Dec 2025,111592,22193,all,N/A,Consistency (%),31281,86.8157
+Globe,T8 - Northwest MIN,Dec 2025,83654,15324,all,N/A,Consistency (%),22641,84.149
